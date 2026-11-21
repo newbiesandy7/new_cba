@@ -1,0 +1,33 @@
+{
+  "_comment": "CHITWAN BARISTA ACADEMY - CENTRAL MEDIA REGISTRY. To add pictures without touching HTML code or bloating your local files, upload your photos to Cloudinary, ImageKit, or any cloud host, and paste the URL here. Set 'category' to: 'latte-art', 'training', 'studio', or 'brewing'.",
+  "brand": {
+    "logo": "assets/cba-logo.png",
+    "alt": "Chitwan Barista Academy Logo"
+  },
+  "heroSlides": [
+    {
+      "image": "assets/DSC01120.JPG",
+      "alt": "Espresso Machine Station at Chitwan Barista Academy"
+    },
+    {
+      "image": "assets/DSC01115.JPG",
+      "alt": "Precision Latte Art Pouring Session"
+    },
+    {
+      "image": "assets/DSC01076.JPG",
+      "alt": "Cupping and Specialty Coffee Beans"
+    }
+  ],
+    "mediaLinks": {
+    "id": "gallery",
+    "urls": [
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233916/DSC01076.jpg",
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233916/DSC01164.jpg",
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233914/DSC01136.jpg",
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233914/DSC01128.jpg",
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233910/DSC01067.jpg",
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233908/DSC01115.jpg",
+      "https://res.cloudinary.com/jn5lagf8/image/upload/v1790233908/DSC01121.jpg"
+    ]
+  }
+}

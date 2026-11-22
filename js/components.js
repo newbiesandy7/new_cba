@@ -107,12 +107,41 @@ const CBA_TEMPLATES = {
                 <div class="mt-2 pt-4 border-t border-roasted-bean/60 space-y-1.5">
                     <p class="font-label-code text-[13px] text-surface-variant/80 flex items-center gap-2">
                         <span class="material-symbols-outlined text-[16px] text-latte-gold/70">mail</span>
-                        INFO@COFFEEOCLOCKNEPAL.COM
+                        <a href="mailto:infochitwanbarista@gmail.com" class="hover:text-latte-gold transition-colors">infochitwanbarista@gmail.com</a>
                     </p>
                     <p class="font-label-code text-[13px] text-surface-variant/80 flex items-center gap-2">
                         <span class="material-symbols-outlined text-[16px] text-latte-gold/70">call</span>
-                        +977 9807266684
+                        <a href="tel:+9779855071348" class="hover:text-latte-gold transition-colors">+977 9855071348</a>
                     </p>
+                    <p class="font-label-code text-[13px] text-surface-variant/80 flex items-center gap-2 pl-[24px]">
+                        <a href="tel:+9779820244441" class="hover:text-latte-gold transition-colors">+977 9820244441</a>
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-2" aria-label="Social media links">
+                    <a href="https://www.instagram.com/chitwan_barista_academy/" target="_blank" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-surface-variant hover:border-latte-gold hover:text-latte-gold transition-colors"
+                        aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-2.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=100087753195515" target="_blank" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-surface-variant hover:border-latte-gold hover:text-latte-gold transition-colors"
+                        aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M13.5 22v-8h2.8l.4-3H13.5V9.1c0-.9.3-1.6 1.7-1.6h1.8V4.8c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5V11H7.1v3H10v8h3.5Z"/></svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@chitwan_barista_academy?lang=en" target="_blank" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-surface-variant hover:border-latte-gold hover:text-latte-gold transition-colors"
+                        aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2.31-2.83V9.34a6.36 6.36 0 1 0 5.76 6.33V9.02a8.16 8.16 0 0 0 4.77 1.52V7.11a4.86 4.86 0 0 1-1-.42Z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.youtube.com/@baristaacademy2022" target="_blank" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-surface-variant hover:border-latte-gold hover:text-latte-gold transition-colors"
+                        aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true">
+                            <path d="M23.5 6.18a3 3 0 0 0-2.11-2.12C19.53 3.58 12 3.58 12 3.58s-7.53 0-9.39.48A3 3 0 0 0 .5 6.18 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.82 3 3 0 0 0 2.11 2.12c1.86.48 9.39.48 9.39.48s7.53 0 9.39-.48a3 3 0 0 0 2.11-2.12A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.82ZM9.6 15.6V8.4l6.27 3.6-6.27 3.6Z"/>
+                        </svg>
+                    </a>
                 </div>
             </div>
         </div>

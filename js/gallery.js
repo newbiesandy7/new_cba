@@ -60,7 +60,7 @@ const CBA_DEFAULT_MEDIA = {
             category: "studio",
             categoryLabel: "Studio & Setup",
             url: "assets/cba_Front.jpeg",
-            caption: "Conveniently located in Kshetrapur-2, Bharatpur, Chitwan with dedicated training labs."
+            caption: "Conveniently located in Bharatpur-10, Indreni Chowk, Chitwan with dedicated training labs."
         },
         {
             id: "gallery-8",

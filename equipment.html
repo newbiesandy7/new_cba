@@ -19,19 +19,19 @@
 <div data-component="navbar"></div>
 
 
-<main class="pt-28 pb-section-gap">
+<main class="equipment-page pt-28 pb-section-gap">
 
     <!-- ══ PAGE HERO ══ -->
-    <section class="max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile mb-section-gap fade-in-up">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-content-gap items-center">
-            <div class="lg:col-span-7 space-y-6">
-                <h1 class="font-headline-display text-[64px] max-md:text-[36px] font-black text-espresso-black leading-tight">
+    <section class="equipment-section max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile mb-section-gap fade-in-up">
+        <div class="equipment-hero-layout grid grid-cols-1 lg:grid-cols-12 gap-content-gap items-center">
+            <div class="equipment-hero-copy lg:col-span-7 space-y-6">
+                <h1 class="equipment-hero-title font-headline-display text-[64px] max-md:text-[36px] font-black text-espresso-black leading-tight">
                     World-Class Gear,<br /><span class="text-primary font-serif italic">Zero Compromise</span>
                 </h1>
-                <p class="font-body-lg text-[19px] max-md:text-[16px] text-on-surface-variant leading-relaxed max-w-2xl">
+                <p class="equipment-intro font-body-lg text-[19px] max-md:text-[16px] text-on-surface-variant leading-relaxed max-w-2xl">
                     Great baristas are shaped on commercial, competition-grade machines. At Chitwan Barista Academy, every workstation is calibrated to exacting SCA tolerances so you build real-world muscle memory from day one.
                 </p>
-                <div class="flex flex-wrap gap-4 pt-2">
+                <div class="equipment-hero-actions flex flex-wrap gap-4 pt-2">
                     <button data-open-modal="enroll" class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 py-3 rounded hover:bg-primary-container transition-all shadow">
                         Train on This Gear
                     </button>
@@ -39,8 +39,27 @@
                         Book a Studio Tour
                     </a>
                 </div>
+                <div class="equipment-partner-card mt-8 rounded-2xl border border-outline-variant/40 bg-surface-bright p-5 flex flex-col sm:flex-row items-center gap-5">
+                    <img src="assets/pitcher house.jpeg" alt="The Pitcher House logo" class="equipment-partner-logo w-28 h-28 object-contain shrink-0" />
+                    <div class="equipment-partner-copy text-center sm:text-left">
+                        <span class="font-label-caps text-[11px] font-bold text-tertiary uppercase tracking-wider">Accessories Partner</span>
+                        <h2 class="font-headline-md text-[24px] font-bold text-espresso-black mt-1">The Pitcher House</h2>
+                        <p class="font-body-md text-[14px] text-on-surface-variant mt-1">Coffee gear and barista accessories for brewing at home or behind the bar.</p>
+                        <div id="pitcher-house-social-links" class="mt-3 pt-3 border-t border-outline-variant/30 flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+                            <span class="font-label-caps text-[11px] font-bold text-primary uppercase tracking-wider">Socials</span>
+                            <a href="https://www.tiktok.com/@the.pitcher.house" target="_blank" rel="noopener noreferrer"
+                                aria-label="The Pitcher House on TikTok"
+                                class="inline-flex items-center gap-1.5 font-body-md text-[13px] text-primary hover:text-primary-container transition-colors">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2.31-2.83V9.34a6.36 6.36 0 1 0 5.76 6.33V9.02a8.16 8.16 0 0 0 4.77 1.52V7.11a4.86 4.86 0 0 1-1-.42Z"/>
+                                </svg>
+                                <span>@the.pitcher.house</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="lg:col-span-5 relative h-[420px] rounded-2xl overflow-hidden border border-outline-variant/40 shadow-lg">
+            <div class="equipment-hero-image lg:col-span-5 relative h-[420px] rounded-2xl overflow-hidden border border-outline-variant/40 shadow-lg">
                 <img src="assets/DSC01142.JPG" alt="Commercial Espresso Machines Station" class="w-full h-full object-cover" />
                 <div class="absolute inset-0 bg-gradient-to-t from-espresso-black/60 to-transparent"></div>
                 <div class="absolute bottom-6 left-6 right-6 text-white">
@@ -52,30 +71,30 @@
     </section>
 
     <!-- ══ EQUIPMENT CATEGORIES ══ -->
-    <section class="max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile mb-section-gap">
+    <section class="equipment-section max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile mb-section-gap">
 
         <!-- 1. Commercial Espresso Machines -->
-        <div class="mb-16 fade-in-up">
-            <div class="flex items-center gap-3 mb-8 pb-3 border-b border-outline-variant/40">
-                <span class="material-symbols-outlined text-primary text-[32px]">coffee_maker</span>
+        <div class="equipment-category mb-16 fade-in-up">
+            <div class="equipment-category-header flex items-center gap-3 mb-8 pb-3 border-b border-outline-variant/40">
+                <span class="equipment-category-icon material-symbols-outlined text-primary text-[32px]">coffee_maker</span>
                 <div>
                     <span class="font-label-caps text-[11px] font-bold text-tertiary uppercase tracking-wider">CATEGORY 01</span>
-                    <h2 class="font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Commercial Espresso Machines</h2>
+                    <h2 class="equipment-category-title font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Commercial Espresso Machines</h2>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="equipment-grid equipment-grid--machines">
                 <article class="group bg-surface-bright rounded-2xl border border-outline-variant/40 overflow-hidden hover:shadow-xl transition-all">
                     <div class="h-[240px] overflow-hidden bg-crema-white">
                         <img src="assets/Faema Espresso Machine.jpeg"
                              alt="Faema Espresso Machine"
                              class="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-6 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">
+                    <div class="equipment-card-copy p-6 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">
                             Faema Espresso Machine
                         </h3>
-                        <p class="font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
+                        <p class="equipment-card-meta font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
                             Italian Machine
                         </p>
                     </div>
@@ -87,11 +106,11 @@
                              alt="Faema E61 Legend Espresso Machine"
                              class="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-6 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">
+                    <div class="equipment-card-copy p-6 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">
                             Faema E61 Legend
                         </h3>
-                        <p class="font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
+                        <p class="equipment-card-meta font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
                             Italian Espresso Machine
                         </p>
                     </div>
@@ -103,11 +122,11 @@
                              alt="Casadio Espresso Machine"
                              class="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-6 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">
+                    <div class="equipment-card-copy p-6 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">
                             Casadio Espresso Machine
                         </h3>
-                        <p class="font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
+                        <p class="equipment-card-meta font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
                             Italian Machine
                         </p>
                     </div>
@@ -119,11 +138,11 @@
                              alt="Sanremo Espresso Machine"
                              class="w-full h-full object-contain p-3 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-6 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">
+                    <div class="equipment-card-copy p-6 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">
                             Sanremo Espresso Machine
                         </h3>
-                        <p class="font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
+                        <p class="equipment-card-meta font-label-caps text-[12px] font-bold text-primary mt-2 tracking-wider">
                             Italian Machine
                         </p>
                     </div>
@@ -132,23 +151,23 @@
         </div>
 
         <!-- 2. Commercial Grinders -->
-        <div class="mb-16 fade-in-up">
-            <div class="flex items-center gap-3 mb-8 pb-3 border-b border-outline-variant/40">
-                <span class="material-symbols-outlined text-primary text-[32px]">settings</span>
+        <div class="equipment-category mb-16 fade-in-up">
+            <div class="equipment-category-header flex items-center gap-3 mb-8 pb-3 border-b border-outline-variant/40">
+                <span class="equipment-category-icon material-symbols-outlined text-primary text-[32px]">settings</span>
                 <div>
                     <span class="font-label-caps text-[11px] font-bold text-tertiary uppercase tracking-wider">CATEGORY 02</span>
-                    <h2 class="font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Precision Grinders & Burr Sets</h2>
+                    <h2 class="equipment-category-title font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Precision Grinders & Burr Sets</h2>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="equipment-grid equipment-grid--grinders">
                 <article class="group bg-crema-white rounded-xl border border-outline-variant/40 overflow-hidden">
                     <div class="h-[220px] overflow-hidden bg-white">
                         <img src="assets/Casadio Coffee Grinder Machine.jpeg" alt="Casadio Coffee Grinder"
                              class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-5 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">Casadio Coffee Grinder</h3>
+                    <div class="equipment-card-copy p-5 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">Casadio Coffee Grinder</h3>
                     </div>
                 </article>
 
@@ -157,8 +176,8 @@
                         <img src="assets/coffee-hand-grinder.jpg" alt="Hand Coffee Grinder"
                              class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-5 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">Hand Coffee Grinder</h3>
+                    <div class="equipment-card-copy p-5 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">Hand Coffee Grinder</h3>
                     </div>
                 </article>
 
@@ -167,24 +186,24 @@
                         <img src="assets/coffee scale.webp" alt="Digital Coffee Scale"
                              class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
                     </div>
-                    <div class="p-5 text-center border-t border-outline-variant/30">
-                        <h3 class="font-headline-md font-bold text-[20px] text-espresso-black">Digital Coffee Scale</h3>
+                    <div class="equipment-card-copy p-5 text-center border-t border-outline-variant/30">
+                        <h3 class="equipment-card-title font-headline-md font-bold text-[20px] text-espresso-black">Digital Coffee Scale</h3>
                     </div>
                 </article>
             </div>
         </div>
 
         <!-- 3. Manual Brew Lab & Accessories -->
-        <div class="fade-in-up">
-            <div class="flex items-center gap-3 mb-8 pb-3 border-b border-outline-variant/40">
-                <span class="material-symbols-outlined text-primary text-[32px]">science</span>
+        <div class="equipment-category fade-in-up">
+            <div class="equipment-category-header flex items-center gap-3 mb-8 pb-3 border-b border-outline-variant/40">
+                <span class="equipment-category-icon material-symbols-outlined text-primary text-[32px]">science</span>
                 <div>
                     <span class="font-label-caps text-[11px] font-bold text-tertiary uppercase tracking-wider">CATEGORY 03</span>
-                    <h2 class="font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Manual Brew Lab & Barista Tools</h2>
+                    <h2 class="equipment-category-title font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Manual Brew Lab & Barista Tools</h2>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="equipment-grid equipment-grid--manual">
                 <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
                     <div class="h-[200px] bg-white overflow-hidden">
                         <img src="assets/French Press.jpeg" alt="French Press" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
@@ -228,12 +247,107 @@
                     <h4 class="font-headline-md font-bold text-[18px] text-espresso-black p-5 border-t border-outline-variant/30 text-center">JTC Blender</h4>
                 </article>
             </div>
+
         </div>
 
     </section>
 
+    <!-- ══ PITCHER HOUSE ACCESSORIES ══ -->
+    <section id="pitcher-house-products" class="equipment-section max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile mb-section-gap fade-in-up">
+        <div class="equipment-category-header flex items-center gap-3 mb-4 pb-3 border-b border-outline-variant/40">
+            <span class="equipment-category-icon material-symbols-outlined text-primary text-[32px]">storefront</span>
+            <div>
+                <span class="font-label-caps text-[11px] font-bold text-tertiary uppercase tracking-wider">Accessories Partner</span>
+                <h2 class="equipment-category-title font-headline-lg text-[34px] max-md:text-[26px] font-black text-espresso-black">Products from The Pitcher House</h2>
+            </div>
+        </div>
+        <p class="equipment-disclaimer font-body-md text-[15px] text-on-surface-variant leading-relaxed mb-6">
+            Illustrative product photos; images may not depict The Pitcher House's exact products or current stock.
+        </p>
+
+        <div class="equipment-grid equipment-grid--products">
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/French Press.jpeg" alt="French press coffee maker" loading="lazy" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">French Press</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/Pitcher.jpg" alt="Stainless steel milk pitcher" loading="lazy" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Pitcher</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-v60.jpg" alt="Ceramic V60 dripper and cup" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">V60 Set</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/coffee-hand-grinder.jpg" alt="Hand coffee grinder" loading="lazy" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Grinder</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-apron.jpg" alt="Barista wearing an apron at work" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Apron</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/moka pot.jpg" alt="Aluminum stovetop moka pot" loading="lazy" class="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Moka Pot</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-cups.jpg" alt="Coffee cup" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Cups</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-matcha-set.jpg" alt="Matcha whisk and tea bowl set" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Matcha Set</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-knock-box.jpg" alt="Coffee grounds knock box with portafilter" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Knock Box</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-distributor.jpg" alt="Barista preparing espresso at a coffee stall" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Distributor</h3>
+            </article>
+            <article class="group bg-surface-bright rounded-xl border border-outline-variant/40 overflow-hidden">
+                <div class="h-[100px] sm:h-[200px] bg-white overflow-hidden">
+                    <img src="assets/pitcher-house-tamper.jpg" alt="Espresso tamper tools" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                </div>
+                <h3 class="flex min-h-[52px] items-center justify-center font-headline-md font-bold text-[13px] sm:text-[18px] text-espresso-black p-2 sm:p-5 border-t border-outline-variant/30 text-center">Tamper</h3>
+            </article>
+        </div>
+
+        <!-- <p class="equipment-page-attributions mt-4 text-[10px] leading-relaxed text-on-surface-variant">
+            Image attributions:
+            <a href="https://commons.wikimedia.org/wiki/File:Hario_V60_dripper_(30519007832).jpg" target="_blank" rel="noopener noreferrer" class="underline">V60 photo by Olgierd Rudak</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a>);
+            <a href="https://www.flickr.com/photos/38578855@N00/493425486" target="_blank" rel="noopener noreferrer" class="underline">apron photo by Adam, L'Iconoclaste Banal</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer" class="underline">CC BY 2.0</a>);
+            <a href="https://commons.wikimedia.org/wiki/File:Coffee_cup_(1).jpg" target="_blank" rel="noopener noreferrer" class="underline">cup photo by Jon Sullivan (public domain)</a>;
+            <a href="https://commons.wikimedia.org/wiki/File:Matcha_kit_for_two.jpg" target="_blank" rel="noopener noreferrer" class="underline">matcha set by MatchaKari1</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>);
+            <a href="https://commons.wikimedia.org/wiki/File:Knockbox.jpg" target="_blank" rel="noopener noreferrer" class="underline">knock box by TROGG (public domain)</a>;
+            <a href="https://commons.wikimedia.org/wiki/File:DSC_9564_A_barista_carefully_tamping_espresso_grounds_at_a_busy_street-side_coffee_stall_preparing_fresh_coffee_for_customers.jpg" target="_blank" rel="noopener noreferrer" class="underline">distributor photo by PattayaPatrol</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" class="underline">CC BY-SA 4.0</a>);
+            <a href="https://commons.wikimedia.org/wiki/File:Espresso-Tamper_01.jpg" target="_blank" rel="noopener noreferrer" class="underline">tamper photo by Olaf Kosinsky</a> (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer" class="underline">CC BY 3.0</a>).
+        </p> -->
+    </section>
+
     <!-- ══ STUDIO SPEC SHEET BANNER ══ -->
-    <section class="max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile py-section-gap bg-espresso-black text-crema-white rounded-2xl mb-section-gap fade-in-up">
+    <section class="equipment-section equipment-banner max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile py-section-gap bg-espresso-black text-crema-white rounded-2xl mb-section-gap fade-in-up">
         <div class="max-w-4xl mx-auto text-center px-4">
             <span class="font-label-caps text-[13px] font-bold text-latte-gold mb-3 block tracking-widest uppercase">The Training Environment</span>
             <h2 class="font-headline-lg text-[40px] max-md:text-[28px] font-black text-crema-white mb-6">Experience True Commercial Standard</h2>

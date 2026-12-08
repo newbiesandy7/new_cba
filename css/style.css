@@ -50,6 +50,277 @@ h1, h2, h3, h4, h5, h6, .font-headline-display, .font-headline-lg, .font-headlin
     border-bottom: 2px solid #6c2f00;
 }
 
+/* ── Responsive navigation layout ── */
+.cba-site-nav .cba-nav-inner {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.cba-site-nav .nav-desktop {
+    display: none;
+}
+
+.cba-site-nav .nav-menu-toggle {
+    align-items: center;
+    display: flex;
+}
+
+.cba-site-nav .nav-mobile-menu {
+    display: none;
+}
+
+.cba-site-nav .nav-mobile-menu.flex {
+    display: flex;
+}
+
+.cba-site-nav .cba-nav-brand-name {
+    white-space: nowrap;
+}
+
+@media (max-width: 767px) {
+    .cba-site-nav .cba-nav-inner {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 380px) {
+    .cba-site-nav .cba-nav-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .cba-site-nav .cba-nav-brand-name {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .cba-site-nav .nav-desktop {
+        display: flex;
+    }
+
+    .cba-site-nav .nav-menu-toggle,
+    .cba-site-nav .nav-mobile-menu,
+    .cba-site-nav .nav-mobile-menu.flex {
+        display: none;
+    }
+}
+
+/* ── Compact equipment page on phones ── */
+.equipment-page .equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+@media (min-width: 640px) {
+    .equipment-page .equipment-grid {
+        gap: 24px;
+    }
+
+    .equipment-page .equipment-grid--products {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) {
+    .equipment-page .equipment-grid--grinders {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .equipment-page .equipment-grid--machines,
+    .equipment-page .equipment-grid--manual,
+    .equipment-page .equipment-grid--products {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .equipment-page {
+        padding-top: 96px;
+        padding-bottom: 48px;
+    }
+
+    .equipment-page .equipment-section {
+        margin-bottom: 40px;
+    }
+
+    .equipment-page .equipment-category {
+        margin-bottom: 40px;
+    }
+
+    .equipment-page .equipment-hero-layout {
+        gap: 24px;
+    }
+
+    .equipment-page .equipment-hero-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .equipment-page .equipment-hero-copy > :not([hidden]) ~ :not([hidden]) {
+        margin-top: 0;
+    }
+
+    .equipment-page .equipment-hero-title {
+        font-size: 30px;
+        line-height: 1.15;
+    }
+
+    .equipment-page .equipment-intro {
+        font-size: 14px;
+        line-height: 1.55;
+    }
+
+    .equipment-page .equipment-hero-actions {
+        gap: 10px;
+        padding-top: 0;
+    }
+
+    .equipment-page .equipment-hero-actions > a,
+    .equipment-page .equipment-hero-actions > button {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .equipment-page .equipment-partner-card {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 12px;
+        margin-top: 0;
+    }
+
+    .equipment-page .equipment-partner-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .equipment-page .equipment-partner-copy {
+        min-width: 0;
+        text-align: left;
+    }
+
+    .equipment-page .equipment-partner-copy h2 {
+        font-size: 19px;
+    }
+
+    .equipment-page .equipment-partner-copy p {
+        font-size: 12px;
+        line-height: 1.45;
+    }
+
+    .equipment-page #pitcher-house-social-links {
+        justify-content: flex-start;
+        gap: 8px;
+        margin-top: 8px;
+        padding-top: 8px;
+    }
+
+    .equipment-page .equipment-hero-image {
+        height: 220px;
+    }
+
+    .equipment-page .equipment-category-header {
+        gap: 10px;
+        margin-bottom: 16px;
+        padding-bottom: 10px;
+    }
+
+    .equipment-page .equipment-category-icon {
+        font-size: 24px;
+    }
+
+    .equipment-page .equipment-category-title {
+        font-size: 21px;
+        line-height: 1.2;
+    }
+
+    .equipment-page .equipment-grid--machines > article > div:first-child,
+    .equipment-page .equipment-grid--grinders > article > div:first-child {
+        height: 136px;
+    }
+
+    .equipment-page .equipment-grid--manual > article > div:first-child {
+        height: 116px;
+    }
+
+    .equipment-page .equipment-grid--products > article > div:first-child {
+        height: 88px;
+    }
+
+    .equipment-page .equipment-grid--machines .equipment-card-copy,
+    .equipment-page .equipment-grid--grinders .equipment-card-copy {
+        padding: 10px 8px;
+    }
+
+    .equipment-page .equipment-card-title {
+        font-size: 14px;
+        line-height: 1.25;
+    }
+
+    .equipment-page .equipment-card-meta {
+        margin-top: 4px;
+        font-size: 10px;
+        line-height: 1.3;
+    }
+
+    .equipment-page .equipment-grid--manual h4 {
+        padding: 9px 5px;
+        font-size: 13px;
+        line-height: 1.25;
+    }
+
+    .equipment-page .equipment-grid--products h3 {
+        min-height: 40px;
+        padding: 6px 4px;
+        font-size: 11px;
+        line-height: 1.2;
+    }
+
+    .equipment-page .equipment-disclaimer {
+        margin-bottom: 16px;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .equipment-page .equipment-page-attributions {
+        font-size: 9px;
+        line-height: 1.45;
+    }
+
+    .equipment-page .equipment-banner {
+        padding: 32px 20px;
+        border-radius: 16px;
+    }
+
+    .equipment-page .equipment-banner h2 {
+        margin-bottom: 16px;
+        font-size: 24px;
+        line-height: 1.2;
+    }
+
+    .equipment-page .equipment-banner p {
+        margin-bottom: 24px;
+        font-size: 14px;
+        line-height: 1.55;
+    }
+
+    .equipment-page .equipment-banner .flex {
+        gap: 10px;
+    }
+
+    .equipment-page .equipment-banner .flex > a,
+    .equipment-page .equipment-banner .flex > button {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+}
+
 /* ── Modal overlay ── */
 .modal-backdrop {
     background-color: rgba(26, 26, 26, 0.65);

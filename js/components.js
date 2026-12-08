@@ -6,15 +6,15 @@
 
 const CBA_TEMPLATES = {
     navbar: `
-    <nav class="bg-crema-white/95 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30 transition-all duration-300">
-        <div class="flex justify-between items-center h-20 px-margin-desktop max-w-7xl mx-auto max-md:px-margin-mobile">
+    <nav class="cba-site-nav bg-crema-white/95 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30 transition-all duration-300">
+        <div class="cba-nav-inner flex justify-between items-center h-20 px-margin-desktop max-w-7xl mx-auto max-md:px-margin-mobile">
             <!-- Brand Logo & Name (Clean, Borderless, No Box) -->
             <a href="index.html" class="flex items-center gap-3.5 group text-primary hover:opacity-95 transition-opacity">
                 <img alt="Chitwan Barista Academy Logo"
-                    class="h-12 w-12 object-contain transition-transform group-hover:scale-105 duration-300 drop-shadow-sm"
+                    class="cba-nav-logo h-12 w-12 object-contain transition-transform group-hover:scale-105 duration-300 drop-shadow-sm"
                     src="assets/cba-logo.png" />
                 <div class="flex flex-col">
-                    <span class="font-headline-md text-[20px] md:text-[22px] font-extrabold tracking-tight text-primary leading-tight">
+                    <span class="cba-nav-brand-name font-headline-md text-[20px] md:text-[22px] font-extrabold tracking-tight text-primary leading-tight">
                         Chitwan Barista Academy
                     </span>
                     <span class="font-label-caps text-[9.5px] tracking-[0.2em] text-on-surface-variant font-semibold uppercase">
@@ -24,7 +24,7 @@ const CBA_TEMPLATES = {
             </a>
 
             <!-- Desktop Navigation Links -->
-            <div class="hidden md:flex gap-1 items-center">
+            <div class="nav-desktop gap-1 items-center">
                 <a class="nav-link font-label-caps text-[13px] font-semibold text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low px-3.5 py-2 rounded"
                     href="index.html">Home</a>
                 <a class="nav-link font-label-caps text-[13px] font-semibold text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low px-3.5 py-2 rounded"
@@ -44,7 +44,7 @@ const CBA_TEMPLATES = {
             </div>
 
             <!-- Mobile Menu Toggle Button -->
-            <div class="md:hidden">
+            <div class="nav-menu-toggle">
                 <button data-mobile-menu-toggle class="p-2 text-primary focus:outline-none flex items-center justify-center" aria-label="Toggle navigation menu">
                     <span class="material-symbols-outlined text-[32px]">menu</span>
                 </button>
@@ -52,7 +52,7 @@ const CBA_TEMPLATES = {
         </div>
 
         <!-- Mobile Dropdown Menu -->
-        <div id="mobile-menu" class="hidden flex-col bg-crema-white/98 border-b border-outline-variant/30 px-6 py-4 space-y-2 md:hidden shadow-lg">
+        <div id="mobile-menu" class="nav-mobile-menu hidden flex-col bg-crema-white/98 border-b border-outline-variant/30 px-6 py-4 space-y-2 shadow-lg">
             <a href="index.html" class="nav-link-mobile font-label-caps text-[13px] font-bold text-on-surface-variant hover:text-primary py-2.5 border-b border-outline-variant/20 block">Home</a>
             <a href="courses.html" class="nav-link-mobile font-label-caps text-[13px] font-bold text-on-surface-variant hover:text-primary py-2.5 border-b border-outline-variant/20 block">Programs</a>
             <a href="about.html" class="nav-link-mobile font-label-caps text-[13px] font-bold text-on-surface-variant hover:text-primary py-2.5 border-b border-outline-variant/20 block">About Us</a>
@@ -92,8 +92,6 @@ const CBA_TEMPLATES = {
                     class="font-body-md text-[15px] text-surface-variant hover:text-crema-white transition-colors w-fit">About Academy</a>
                 <a href="equipment.html"
                     class="font-body-md text-[15px] text-surface-variant hover:text-crema-white transition-colors w-fit">Equipment & Lab</a>
-                <a href="coffee.html"
-                    class="font-body-md text-[15px] text-surface-variant hover:text-crema-white transition-colors w-fit">Coffee Origins</a>
                 <a href="visit_contact.html"
                     class="font-body-md text-[15px] text-surface-variant hover:text-crema-white transition-colors w-fit">Visit & Contact</a>
             </div>
@@ -102,7 +100,7 @@ const CBA_TEMPLATES = {
                 <a href="https://maps.app.goo.gl/sW4iKzM5RqnSDjni7" target="_blank" rel="noopener noreferrer"
                     class="font-body-md text-[15px] text-surface-variant hover:text-latte-gold transition-colors inline-flex items-start gap-2 group">
                     <span class="material-symbols-outlined text-[18px] mt-0.5 text-latte-gold/70 group-hover:text-latte-gold">location_on</span>
-                    <span>Kshetrapur-2, Bharatpur, Chitwan, Nepal</span>
+                    <span>Bharatpur-10, Indreni Chowk, Chitwan, Nepal</span>
                 </a>
                 <div class="mt-2 pt-4 border-t border-roasted-bean/60 space-y-1.5">
                     <p class="font-label-code text-[13px] text-surface-variant/80 flex items-center gap-2">
@@ -128,17 +126,17 @@ const CBA_TEMPLATES = {
                         aria-label="Facebook">
                         <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M13.5 22v-8h2.8l.4-3H13.5V9.1c0-.9.3-1.6 1.7-1.6h1.8V4.8c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5V11H7.1v3H10v8h3.5Z"/></svg>
                     </a>
-                    <a href="https://www.tiktok.com/@chitwan_barista_academy?lang=en" target="_blank" rel="noopener noreferrer"
-                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-surface-variant hover:border-latte-gold hover:text-latte-gold transition-colors"
+                    <a href="https://www.tiktok.com/@the.pitcher.house" target="_blank" rel="noopener noreferrer"
+                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-crema-white hover:border-latte-gold hover:text-latte-gold transition-colors"
                         aria-label="TikTok">
-                        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" class="w-5 h-5 fill-current" aria-hidden="true">
                             <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 1 1-2.31-2.83V9.34a6.36 6.36 0 1 0 5.76 6.33V9.02a8.16 8.16 0 0 0 4.77 1.52V7.11a4.86 4.86 0 0 1-1-.42Z"/>
                         </svg>
                     </a>
                     <a href="https://www.youtube.com/@baristaacademy2022" target="_blank" rel="noopener noreferrer"
-                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-surface-variant hover:border-latte-gold hover:text-latte-gold transition-colors"
+                        class="w-9 h-9 rounded-full border border-roasted-bean/70 flex items-center justify-center text-crema-white hover:border-latte-gold hover:text-latte-gold transition-colors"
                         aria-label="YouTube">
-                        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" class="w-5 h-5 fill-current" aria-hidden="true">
                             <path d="M23.5 6.18a3 3 0 0 0-2.11-2.12C19.53 3.58 12 3.58 12 3.58s-7.53 0-9.39.48A3 3 0 0 0 .5 6.18 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.82 3 3 0 0 0 2.11 2.12c1.86.48 9.39.48 9.39.48s7.53 0 9.39-.48a3 3 0 0 0 2.11-2.12A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.82ZM9.6 15.6V8.4l6.27 3.6-6.27 3.6Z"/>
                         </svg>
                     </a>

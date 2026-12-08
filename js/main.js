@@ -8,13 +8,10 @@ document.addEventListener("DOMContentLoaded", () => {
     // 2. Highlight Active Page Link in Navigation
     initActiveNavLinks();
 
-    // 3. Mobile Navigation Menu Drawer Toggle
-    initMobileMenu();
-
-    // 4. Universal Enrollment & Contact Modal Handler
+    // 3. Universal Enrollment & Contact Modal Handler
     initEnrollmentModal();
 
-    // 5. Student review carousel
+    // 4. Google review carousel
     initReviewCarousel();
 });
 
@@ -61,38 +58,6 @@ function initActiveNavLinks() {
         ) {
             link.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary');
             link.classList.remove('text-on-surface-variant');
-        }
-    });
-}
-
-/**
- * Mobile Navigation Drawer Toggle Handler
- */
-function initMobileMenu() {
-    const toggleBtns = document.querySelectorAll('[data-mobile-menu-toggle]');
-    const mobileMenu = document.getElementById('mobile-menu');
-
-    if (!toggleBtns.length || !mobileMenu) return;
-
-    toggleBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            const isHidden = mobileMenu.classList.contains('hidden');
-            if (isHidden) {
-                mobileMenu.classList.remove('hidden');
-                mobileMenu.classList.add('flex');
-            } else {
-                mobileMenu.classList.add('hidden');
-                mobileMenu.classList.remove('flex');
-            }
-        });
-    });
-
-    // Close mobile menu when clicking outside
-    document.addEventListener('click', (e) => {
-        if (mobileMenu && !mobileMenu.contains(e.target) && !e.target.closest('[data-mobile-menu-toggle]')) {
-            mobileMenu.classList.add('hidden');
-            mobileMenu.classList.remove('flex');
         }
     });
 }

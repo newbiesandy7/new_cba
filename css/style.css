@@ -242,11 +242,11 @@ h1, h2, h3, h4, h5, h6, .font-headline-display, .font-headline-lg, .font-headlin
 
     .equipment-page .equipment-grid--machines > article > div:first-child,
     .equipment-page .equipment-grid--grinders > article > div:first-child {
-        height: 136px;
+        height: 176px;
     }
 
     .equipment-page .equipment-grid--manual > article > div:first-child {
-        height: 116px;
+        height: 160px;
     }
 
     .equipment-page .equipment-grid--products > article > div:first-child {
@@ -270,8 +270,8 @@ h1, h2, h3, h4, h5, h6, .font-headline-display, .font-headline-lg, .font-headlin
     }
 
     .equipment-page .equipment-grid--manual h4 {
-        padding: 9px 5px;
-        font-size: 13px;
+        padding: 12px 8px;
+        font-size: 14px;
         line-height: 1.25;
     }
 
@@ -318,6 +318,207 @@ h1, h2, h3, h4, h5, h6, .font-headline-display, .font-headline-lg, .font-headlin
     .equipment-page .equipment-banner .flex > button {
         padding: 10px 14px;
         font-size: 11px;
+    }
+}
+
+/* ── Pitcher House product feature ── */
+.equipment-page .pitcher-house-section {
+    padding: clamp(24px, 4vw, 48px);
+    border: 1px solid rgba(79, 45, 24, 0.12);
+    border-radius: 24px;
+    background: #f5eee3;
+}
+
+.pitcher-house-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(79, 45, 24, 0.16);
+}
+
+.pitcher-house-brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.pitcher-house-logo {
+    width: 112px;
+    height: 112px;
+    flex: 0 0 auto;
+    border: 1px solid rgba(79, 45, 24, 0.12);
+    border-radius: 18px;
+    background: #fffdf8;
+    object-fit: contain;
+}
+
+.pitcher-house-title {
+    margin-top: 4px;
+    color: #28170e;
+    font-family: var(--font-headline-md, Georgia, serif);
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 700;
+    line-height: 1.12;
+}
+
+.pitcher-house-description {
+    margin-top: 8px;
+    color: #62574f;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.pitcher-house-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex: 0 0 auto;
+    padding: 13px 18px;
+    border-radius: 8px;
+    background: #3c2417;
+    color: #fffaf1;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.pitcher-house-cta:hover {
+    transform: translateY(-2px);
+    background: #5a351f;
+}
+
+.pitcher-house-cta .material-symbols-outlined {
+    font-size: 18px;
+}
+
+.pitcher-house-products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.pitcher-house-product-card {
+    overflow: hidden;
+    border: 1px solid rgba(79, 45, 24, 0.12);
+    border-radius: 14px;
+    background: #fffdf9;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.pitcher-house-product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(48, 31, 19, 0.1);
+}
+
+.pitcher-house-product-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 240px;
+    overflow: hidden;
+    padding: 12px;
+    background: #fff;
+}
+
+.pitcher-house-product-image img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 300ms ease;
+}
+
+.pitcher-house-product-card:hover .pitcher-house-product-image img {
+    transform: scale(1.04);
+}
+
+.pitcher-house-product-name {
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 16px;
+    border-top: 1px solid rgba(79, 45, 24, 0.1);
+    color: #30231c;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-align: center;
+}
+
+@media (min-width: 700px) {
+    .pitcher-house-products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .pitcher-house-products-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .equipment-page .pitcher-house-section {
+        padding: 20px 14px;
+        border-radius: 18px;
+    }
+
+    .pitcher-house-header {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 18px;
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+    }
+
+    .pitcher-house-brand {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .pitcher-house-logo {
+        width: 68px;
+        height: 68px;
+        border-radius: 12px;
+    }
+
+    .pitcher-house-title {
+        font-size: 23px;
+    }
+
+    .pitcher-house-description {
+        margin-top: 5px;
+        font-size: 13px;
+    }
+
+    .pitcher-house-cta {
+        width: 100%;
+        padding: 12px 16px;
+    }
+
+    .pitcher-house-products-grid {
+        gap: 12px;
+    }
+
+    .pitcher-house-product-image {
+        height: 184px;
+        padding: 8px;
+    }
+
+    .pitcher-house-product-name {
+        min-height: 46px;
+        padding: 10px;
+        font-size: 13px;
     }
 }
 

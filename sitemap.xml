@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.chitwanbaristaacademy.com/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/class1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/class.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/class2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/student1.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/student3.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.chitwanbaristaacademy.com/courses.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/DSC01120.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.chitwanbaristaacademy.com/about.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/DSC01128.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.chitwanbaristaacademy.com/visit_contact.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/cba_Front.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.chitwanbaristaacademy.com/equipment.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/DSC01142.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.chitwanbaristaacademy.com/coffee.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://www.chitwanbaristaacademy.com/assets/pouring.webp</image:loc></image:image>
+  </url>
+</urlset>

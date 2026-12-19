@@ -1,0 +1,13 @@
+{
+  "name": "Chitwan Barista Academy",
+  "short_name": "CBA",
+  "description": "Practical barista and coffee training in Bharatpur, Chitwan, Nepal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFCF7",
+  "theme_color": "#6c2f00",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

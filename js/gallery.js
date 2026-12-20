@@ -160,7 +160,7 @@ function renderGallery(container, items) {
 
     container.innerHTML = `
         <!-- Filter Tabs -->
-        <div class="flex flex-wrap justify-center gap-2.5 mb-10" id="gallery-filter-tabs">
+        <div class="m-chips flex flex-wrap justify-center gap-2.5 mb-10 max-md:mb-5" id="gallery-filter-tabs">
             ${categories.map(cat => `
                 <button data-cat="${cat.id}" class="gallery-tab-btn font-label-caps text-[12px] font-bold px-5 py-2.5 rounded-full transition-all duration-200 border ${cat.id === 'all' ? 'bg-primary text-white border-primary shadow-sm' : 'bg-surface-bright text-on-surface-variant border-outline-variant/40 hover:border-primary/50'}">
                     ${cat.label}
@@ -169,7 +169,8 @@ function renderGallery(container, items) {
         </div>
 
         <!-- Grid Container -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="gallery-grid"></div>
+        <div class="m-swipe-hint" aria-hidden="true">Swipe <span class="material-symbols-outlined">swipe_left</span></div>
+        <div class="m-swipe grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="gallery-grid"></div>
 
         <!-- Lightbox Modal -->
         <div id="cba-lightbox" class="fixed inset-0 z-[120] hidden items-center justify-center bg-espresso-black/90 backdrop-blur-md p-4 transition-all">
@@ -214,7 +215,7 @@ function renderGallery(container, items) {
         filteredItems = activeCategory === "all" ? items : items.filter(it => it.category === activeCategory);
 
         grid.innerHTML = filteredItems.map((item, index) => `
-            <div data-gallery-index="${index}" class="gallery-item group relative h-72 rounded-lg overflow-hidden border border-outline-variant/40 shadow-sm hover:shadow-xl transition-all duration-500 cursor-pointer bg-surface-container-low fade-in-up visible">
+            <div data-gallery-index="${index}" class="gallery-item group relative h-72 max-md:h-64 rounded-lg overflow-hidden border border-outline-variant/40 shadow-sm hover:shadow-xl transition-all duration-500 cursor-pointer bg-surface-container-low fade-in-up visible">
                 <img src="${item.url}" alt="${item.alt || item.title}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-700 ease-out" />
                 <div class="absolute inset-0 bg-gradient-to-t from-espresso-black/85 via-espresso-black/25 to-transparent opacity-80 group-hover:opacity-95 transition-opacity duration-300"></div>
                 <div class="absolute top-3 left-3 bg-crema-white/90 backdrop-blur-sm text-primary font-label-caps text-[10.5px] font-bold px-2.5 py-1 rounded shadow-sm border border-primary/20">

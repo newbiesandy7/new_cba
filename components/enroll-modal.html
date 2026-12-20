@@ -19,21 +19,21 @@
                 <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                     FULL NAME *
                 </label>
-                <input type="text" required placeholder="e.g. Sujan Sharma"
+                <input type="text" name="name" required autocomplete="name" placeholder="e.g. Sujan Sharma"
                     class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]" />
             </div>
             <div>
                 <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                     EMAIL ADDRESS *
                 </label>
-                <input type="email" required placeholder="name@example.com"
+                <input type="email" name="email" required autocomplete="email" placeholder="name@example.com"
                     class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]" />
             </div>
             <div>
                 <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                     PHONE / WHATSAPP NUMBER *
                 </label>
-                <input type="tel" required placeholder="+977 9800000000"
+                <input type="tel" name="phone" required autocomplete="tel" placeholder="+977 9800000000"
                     class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]" />
             </div>
             <div>
@@ -51,9 +51,13 @@
                 <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                     MESSAGE / PREFERRED START DATE (OPTIONAL)
                 </label>
-                <textarea rows="3" placeholder="Tell us your goals or preferred schedule..."
+                <textarea name="message" rows="3" placeholder="Tell us your goals or preferred schedule..."
                     class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]"></textarea>
             </div>
+            <p class="flex items-center gap-1.5 font-body-md text-[12px] text-on-surface-variant">
+                <span class="material-symbols-outlined text-[16px] text-[#25D366]">chat</span>
+                Opens WhatsApp with your details filled in. Just press Send.
+            </p>
             <div class="pt-2 flex justify-end gap-3">
                 <button type="button" data-close-modal
                     class="px-5 py-2.5 border border-outline-variant/50 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md text-[15px]">
@@ -61,7 +65,7 @@
                 </button>
                 <button type="submit"
                     class="px-6 py-2.5 bg-primary text-white rounded hover:bg-primary-container transition-colors font-body-md font-bold text-[15px] shadow">
-                    Submit Application
+                    Send via WhatsApp
                 </button>
             </div>
         </form>

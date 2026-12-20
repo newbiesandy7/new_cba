@@ -637,3 +637,100 @@ h1, h2, h3, h4, h5, h6, .font-headline-display, .font-headline-lg, .font-headlin
     animation: fadeIn 0.2s ease-out forwards;
 }
 
+
+/* ══════════════════════════════════════════
+   MOBILE LAYOUT (≤767px) — less vertical scrolling
+══════════════════════════════════════════ */
+@media (max-width: 767px) {
+    /* Tighter vertical rhythm between sections */
+    .py-section-gap {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .mb-section-gap {
+        margin-bottom: 48px;
+    }
+
+    /* Swipe rows: card grids become one horizontal, snap-scrolling row.
+       The next card peeks in so users can tell there is more to swipe. */
+    .m-swipe {
+        display: flex !important;
+        gap: 14px !important;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scroll-snap-type: x mandatory;
+        scroll-padding-left: 20px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        margin-left: -20px;
+        margin-right: -20px;
+        padding: 4px 20px 14px;
+    }
+
+    .m-swipe::-webkit-scrollbar {
+        display: none;
+    }
+
+    .m-swipe > * {
+        flex: 0 0 84%;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+        scroll-snap-align: start;
+    }
+
+    .m-swipe--narrow > * {
+        flex-basis: 64%;
+    }
+
+    /* Cards off to the side should not wait for a scroll-reveal */
+    .m-swipe > .fade-in-up {
+        opacity: 1;
+        transform: none;
+    }
+
+    /* Filter chips: one scrollable line instead of several wrapped rows */
+    .m-chips {
+        flex-wrap: nowrap !important;
+        justify-content: flex-start !important;
+        overflow-x: auto;
+        scrollbar-width: none;
+        margin-left: -20px;
+        margin-right: -20px;
+        padding: 0 20px 4px;
+    }
+
+    .m-chips::-webkit-scrollbar {
+        display: none;
+    }
+
+    .m-chips > * {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    /* Small "swipe" hint shown above swipe rows */
+    .m-swipe-hint {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 4px;
+        margin-bottom: 8px;
+        color: #877369;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    .m-swipe-hint .material-symbols-outlined {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 768px) {
+    .m-swipe-hint {
+        display: none;
+    }
+}

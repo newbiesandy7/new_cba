@@ -68,22 +68,22 @@ const CBA_TEMPLATES = {
 
     footer: `
     <footer class="w-full py-section-gap bg-espresso-black border-t border-roasted-bean text-crema-white">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-content-gap px-margin-desktop max-w-7xl mx-auto max-md:px-margin-mobile">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-content-gap max-md:gap-6 px-margin-desktop max-w-7xl mx-auto max-md:px-margin-mobile">
             <div class="md:col-span-4">
                 <div class="font-headline-md text-[20px] font-bold text-crema-white flex items-center gap-3 mb-4">
                     <img alt="Chitwan Barista Academy Logo" class="h-10 w-10 object-contain drop-shadow"
                         src="assets/cba-logo.png" />
                     <span>Chitwan Barista Academy</span>
                 </div>
-                <p class="font-body-md text-surface-variant/80 mb-6 max-w-sm leading-relaxed text-[15px]">
+                <p class="font-body-md text-surface-variant/80 mb-6 max-md:mb-3 max-w-sm leading-relaxed text-[15px]">
                     Rooted in our origins, we believe as we grow, our community grows with us. House of Champs.
                 </p>
                 <div class="font-body-md text-surface-variant/60 text-[14px]">
                     &copy; 2024–2026 Chitwan Barista Academy. All rights reserved.
                 </div>
             </div>
-            <div class="md:col-span-4 flex flex-col gap-3">
-                <h4 class="font-label-caps text-[12px] font-bold text-latte-gold mb-2 tracking-widest uppercase">QUICK LINKS</h4>
+            <div class="md:col-span-4 flex flex-col max-md:flex-row max-md:flex-wrap gap-3 max-md:gap-x-5 max-md:gap-y-2">
+                <h4 class="font-label-caps text-[12px] font-bold text-latte-gold mb-2 max-md:mb-0 max-md:w-full tracking-widest uppercase">QUICK LINKS</h4>
                 <a href="index.html"
                     class="font-body-md text-[15px] text-surface-variant hover:text-crema-white transition-colors w-fit">Home</a>
                 <a href="courses.html"
@@ -167,21 +167,21 @@ const CBA_TEMPLATES = {
                     <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                         FULL NAME *
                     </label>
-                    <input type="text" required placeholder="e.g. Sujan Sharma"
+                    <input type="text" name="name" required autocomplete="name" placeholder="e.g. Sujan Sharma"
                         class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]" />
                 </div>
                 <div>
                     <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                         EMAIL ADDRESS *
                     </label>
-                    <input type="email" required placeholder="name@example.com"
+                    <input type="email" name="email" required autocomplete="email" placeholder="name@example.com"
                         class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]" />
                 </div>
                 <div>
                     <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                         PHONE / WHATSAPP NUMBER *
                     </label>
-                    <input type="tel" required placeholder="+977 9800000000"
+                    <input type="tel" name="phone" required autocomplete="tel" placeholder="+977 9800000000"
                         class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]" />
                 </div>
                 <div>
@@ -190,19 +190,22 @@ const CBA_TEMPLATES = {
                     </label>
                     <select name="course" id="modal-course-select"
                         class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]">
-                        <option value="Basic Barista Skills">Basic Barista Skills (2 Weeks Intensive)</option>
-                        <option value="Advanced Latte Art">Advanced Latte Art (3 Weeks Specialized)</option>
-                        <option value="Sensory & Brewing Masterclass">Sensory & Manual Brewing Masterclass</option>
-                        <option value="Commercial Café Operations">Commercial Café Operations & Bar Flow</option>
+                        <option value="Basic Course">Basic Course (45 Days)</option>
+                        <option value="Crash Course">Crash Course (10 Days)</option>
+                        <option value="Latte Art Course">Latte Art Course (15 Days)</option>
                     </select>
                 </div>
                 <div>
                     <label class="block font-label-caps text-[11px] font-semibold text-on-surface-variant mb-1 tracking-wider">
                         MESSAGE / PREFERRED START DATE (OPTIONAL)
                     </label>
-                    <textarea rows="3" placeholder="Tell us your goals or preferred schedule..."
+                    <textarea name="message" rows="3" placeholder="Tell us your goals or preferred schedule..."
                         class="w-full px-4 py-2.5 bg-surface-container-low border border-outline-variant/50 rounded focus:outline-none focus:border-primary text-espresso-black font-body-md text-[15px]"></textarea>
                 </div>
+                <p class="flex items-center gap-1.5 font-body-md text-[12px] text-on-surface-variant">
+                    <span class="material-symbols-outlined text-[16px] text-[#25D366]">chat</span>
+                    Opens WhatsApp with your details filled in. Just press Send.
+                </p>
                 <div class="pt-2 flex justify-end gap-3">
                     <button type="button" data-close-modal
                         class="px-5 py-2.5 border border-outline-variant/50 rounded text-on-surface-variant hover:bg-surface-container-low transition-colors font-body-md text-[15px]">
@@ -210,7 +213,7 @@ const CBA_TEMPLATES = {
                     </button>
                     <button type="submit"
                         class="px-6 py-2.5 bg-primary text-white rounded hover:bg-primary-container transition-colors font-body-md font-bold text-[15px] shadow">
-                        Submit Application
+                        Send via WhatsApp
                     </button>
                 </div>
             </form>
@@ -248,6 +251,7 @@ async function loadComponents() {
     highlightActiveNav();
     bindMobileMenu();
     bindModals();
+    bindTourForm();
 }
 
 /**
@@ -362,24 +366,77 @@ function bindModals() {
     if (form) {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
+            const data = new FormData(form);
+            const url = sendToWhatsApp("Hello Chitwan Barista Academy! I would like to enroll.", [
+                ['Name', data.get('name')],
+                ['Phone / WhatsApp', data.get('phone')],
+                ['Email', data.get('email')],
+                ['Course', data.get('course')],
+                ['Message', data.get('message')]
+            ]);
             closeModal();
-            showEnrollmentToast();
+            showEnrollmentToast(url);
             form.reset();
         });
     }
 }
 
 /**
- * Toast Notification on Form Submission
+ * WhatsApp hand-off: forms open a chat with the academy, details pre-filled.
  */
-function showEnrollmentToast() {
+const CBA_WHATSAPP_NUMBER = '9779855071348';
+
+function buildWhatsAppUrl(intro, fields) {
+    const lines = fields
+        .filter(([, value]) => value && String(value).trim())
+        .map(([label, value]) => `*${label}:* ${String(value).trim()}`);
+    const text = `${intro}\n\n${lines.join('\n')}`;
+    return `https://wa.me/${CBA_WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+}
+
+/** Opens WhatsApp (app on phones, WhatsApp Web on computers) and returns the link. */
+function sendToWhatsApp(intro, fields) {
+    const url = buildWhatsAppUrl(intro, fields);
+    const win = window.open(url, '_blank');
+    if (!win) window.location.href = url; // pop-up blocked: open in this tab
+    return url;
+}
+
+/**
+ * "Book a Campus Tour" form on the Visit & Contact page
+ */
+function bindTourForm() {
+    const form = document.getElementById('tour-request-form');
+    if (!form) return;
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = new FormData(form);
+        const url = sendToWhatsApp("Hello Chitwan Barista Academy! I would like to book a campus tour.", [
+            ['Name', data.get('name')],
+            ['Phone', data.get('phone')],
+            ['Email', data.get('email')],
+            ['Preferred visit date', data.get('date')],
+            ['Message', data.get('message')]
+        ]);
+        showEnrollmentToast(url, 'Almost done!');
+        form.reset();
+    });
+}
+
+/**
+ * Toast shown after a form hands off to WhatsApp, with a link in case WhatsApp did not open
+ */
+function showEnrollmentToast(whatsappUrl, title = 'Almost done!') {
     const toast = document.createElement('div');
-    toast.className = 'fixed bottom-6 right-6 z-[200] bg-primary text-crema-white px-6 py-4 rounded-lg shadow-2xl border border-latte-gold/30 flex items-center gap-3 transition-all duration-500 translate-y-8 opacity-0';
+    toast.className = 'fixed bottom-6 right-6 left-6 sm:left-auto sm:max-w-sm z-[200] bg-primary text-crema-white px-6 py-4 rounded-lg shadow-2xl border border-latte-gold/30 flex items-start gap-3 transition-all duration-500 translate-y-8 opacity-0';
+    toast.setAttribute('role', 'status');
     toast.innerHTML = `
-        <span class="material-symbols-outlined text-latte-gold text-[28px]">check_circle</span>
+        <span class="material-symbols-outlined text-latte-gold text-[28px]">chat</span>
         <div>
-            <h4 class="font-headline-md font-bold text-[16px]">Application Received!</h4>
-            <p class="font-body-md text-[13px] text-crema-white/90">Our academy coordinator will contact you via WhatsApp / Email within 24 hours.</p>
+            <h4 class="font-headline-md font-bold text-[16px]">${title}</h4>
+            <p class="font-body-md text-[13px] text-crema-white/90">Press <strong>Send</strong> in WhatsApp so we receive your details. We reply within 24 hours.</p>
+            <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 font-body-md font-bold text-[13px] text-latte-gold underline underline-offset-2">WhatsApp didn't open? Tap here</a>
         </div>
     `;
     document.body.appendChild(toast);
@@ -391,7 +448,7 @@ function showEnrollmentToast() {
     setTimeout(() => {
         toast.classList.add('translate-y-8', 'opacity-0');
         setTimeout(() => toast.remove(), 500);
-    }, 4500);
+    }, 9000);
 }
 
 // Auto-run on DOM ready

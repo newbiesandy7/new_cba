@@ -8,9 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
     // 2. Highlight Active Page Link in Navigation
     initActiveNavLinks();
 
-    // 3. Universal Enrollment & Contact Modal Handler
-    initEnrollmentModal();
-
     // 4. Google review carousel
     initReviewCarousel();
 });
@@ -62,59 +59,6 @@ function initActiveNavLinks() {
     });
 }
 
-/**
- * Global Enrollment Modal and Toast Notification System
- */
-function initEnrollmentModal() {
-    const openBtns = document.querySelectorAll('[data-open-modal], .btn-enroll');
-    const modal = document.getElementById('enroll-modal');
-    if (!modal) return;
-
-    const closeBtns = modal.querySelectorAll('[data-close-modal]');
-    const form = modal.querySelector('form');
-
-    openBtns.forEach(btn => {
-        btn.addEventListener('click', (e) => {
-            e.preventDefault();
-            const courseName = btn.getAttribute('data-course-name') || '';
-            const courseSelect = modal.querySelector('select[name="course"]');
-            if (courseSelect && courseName) {
-                courseSelect.value = courseName;
-            }
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            document.body.style.overflow = 'hidden';
-        });
-    });
-
-    closeBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.style.overflow = '';
-        });
-    });
-
-    modal.addEventListener('click', (e) => {
-        if (e.target === modal) {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.style.overflow = '';
-        }
-    });
-
-    if (form) {
-        form.addEventListener('submit', (e) => {
-            e.preventDefault();
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.style.overflow = '';
-            showToast('Enrollment Application Received! We will contact you within 24 hours.');
-            form.reset();
-        });
-    }
-}
-
 function initReviewCarousel() {
     const slides = [...document.querySelectorAll('[data-review-slide]')];
     const thumbs = [...document.querySelectorAll('[data-review-thumb]')];
@@ -142,29 +86,4 @@ function initReviewCarousel() {
     thumbs.forEach((thumb, thumbIndex) => {
         thumb.addEventListener('click', () => showReview(thumbIndex));
     });
-}
-
-/**
- * Toast Notification Utility
- */
-function showToast(message) {
-    let toast = document.getElementById('global-toast');
-    if (!toast) {
-        toast = document.createElement('div');
-        toast.id = 'global-toast';
-        toast.className = 'fixed bottom-6 right-6 z-50 bg-espresso-black text-crema-white px-6 py-4 rounded shadow-xl border border-latte-gold flex items-center gap-3 transition-all duration-300 transform translate-y-10 opacity-0';
-        document.body.appendChild(toast);
-    }
-
-    toast.innerHTML = `<span class="material-symbols-outlined text-latte-gold">check_circle</span><span>${message}</span>`;
-    
-    // Animate in
-    setTimeout(() => {
-        toast.classList.remove('translate-y-10', 'opacity-0');
-    }, 10);
-
-    // Animate out after 4 seconds
-    setTimeout(() => {
-        toast.classList.add('translate-y-10', 'opacity-0');
-    }, 4000);
 }

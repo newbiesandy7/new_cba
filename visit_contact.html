@@ -205,34 +205,38 @@
             <h2 class="font-headline-lg text-[40px] max-md:text-[28px] font-black text-espresso-black mb-3">Book a Campus Tour</h2>
             <p class="font-body-md text-[16px] text-on-surface-variant">Interested in viewing our machines, cupping lab, and training stations before enrolling? Schedule a personalized visit with our lead instructors.</p>
         </div>
-        <form class="space-y-6 bg-crema-white border border-outline-variant/40 p-8 rounded-2xl shadow-lg">
+        <form id="tour-request-form" class="space-y-6 max-md:space-y-4 bg-crema-white border border-outline-variant/40 p-8 max-md:p-5 rounded-2xl shadow-lg">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                     <label class="block font-label-caps text-[11px] font-bold text-on-surface-variant mb-2 tracking-wider uppercase" for="name">Full Name</label>
-                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="name" placeholder="Sujan Sharma" type="text" required/>
+                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="name" name="name" autocomplete="name" placeholder="Sujan Sharma" type="text" required/>
                 </div>
                 <div>
                     <label class="block font-label-caps text-[11px] font-bold text-on-surface-variant mb-2 tracking-wider uppercase" for="email">Email Address</label>
-                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="email" placeholder="sujan@example.com" type="email" required/>
+                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="email" name="email" autocomplete="email" placeholder="sujan@example.com" type="email" required/>
                 </div>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                     <label class="block font-label-caps text-[11px] font-bold text-on-surface-variant mb-2 tracking-wider uppercase" for="phone">Phone Number</label>
-                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="phone" placeholder="+977 9800000000" type="tel" required/>
+                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="phone" name="phone" autocomplete="tel" placeholder="+977 9800000000" type="tel" required/>
                 </div>
                 <div>
                     <label class="block font-label-caps text-[11px] font-bold text-on-surface-variant mb-2 tracking-wider uppercase" for="date">Preferred Visit Date</label>
-                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="date" type="date" required/>
+                    <input class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none" id="date" name="date" type="date" required/>
                 </div>
             </div>
             <div>
                 <label class="block font-label-caps text-[11px] font-bold text-on-surface-variant mb-2 tracking-wider uppercase" for="message">Message / Questions (Optional)</label>
-                <textarea class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none resize-none" id="message" placeholder="Any specific equipment or courses you would like to inspect?" rows="4"></textarea>
+                <textarea class="w-full bg-surface-container-low border border-outline-variant/50 focus:border-primary rounded px-4 py-3 font-body-md text-on-background transition-colors focus:outline-none resize-none" id="message" name="message" placeholder="Any specific equipment or courses you would like to inspect?" rows="4"></textarea>
             </div>
             <button class="w-full bg-primary text-white font-label-caps text-[14px] font-bold py-4 rounded hover:bg-primary-container transition-all flex items-center justify-center gap-2 shadow-lg" type="submit">
-                Request Visit Tour <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                Request Visit via WhatsApp <span class="material-symbols-outlined text-sm">arrow_forward</span>
             </button>
+            <p class="flex items-center justify-center gap-1.5 font-body-md text-[12px] text-on-surface-variant">
+                <span class="material-symbols-outlined text-[16px] text-[#25D366]">chat</span>
+                Opens WhatsApp with your details filled in. Just press Send.
+            </p>
         </form>
     </section>
 </main>

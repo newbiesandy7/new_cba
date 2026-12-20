@@ -128,11 +128,12 @@
 
     <!-- ── Course Cards (3 Training Programs) ── -->
     <section class="max-w-7xl mx-auto px-margin-desktop max-md:px-margin-mobile mb-section-gap">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="m-swipe-hint" aria-hidden="true">Swipe <span class="material-symbols-outlined">swipe_left</span></div>
+        <div class="m-swipe grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
             <!-- Course 1: Basic Course -->
             <div class="group bg-surface-bright border border-outline-variant/50 rounded-xl hover:shadow-[0_16px_40px_rgba(139,69,19,0.12)] transition-all duration-300 overflow-hidden flex flex-col fade-in-up">
-                <div class="h-64 overflow-hidden relative">
+                <div class="h-64 max-md:h-44 overflow-hidden relative">
                     <img alt="Basic barista course practical session in Chitwan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                         src="assets/DSC01067.webp" />
                     <div class="absolute inset-0 bg-gradient-to-t from-espresso-black/50 to-transparent"></div>
@@ -141,7 +142,7 @@
                         <span class="font-label-code text-[12px] bg-espresso-black/70 px-2.5 py-1 rounded backdrop-blur-sm">MODULE 01</span>
                     </div>
                 </div>
-                <div class="p-8 flex flex-col flex-1">
+                <div class="p-8 max-md:p-5 flex flex-col flex-1">
                     <div class="flex justify-between items-start mb-3">
                         <h2 class="font-headline-md font-bold text-[26px] text-espresso-black">Basic Course</h2>
                         <span class="font-headline-md font-bold text-[18px] text-primary">45 Days</span>
@@ -152,19 +153,19 @@
 
                     <h4 class="font-label-caps text-[12px] font-bold text-espresso-black mb-3 tracking-wider">WHAT YOU WILL LEARN:</h4>
                     <ul class="space-y-2.5 mb-8 flex-1">
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Espresso Extraction Physics:</strong> Dose, yield, brew ratios, flow dynamics, and channeling prevention.</span>
                         </li>
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Grinder Calibration:</strong> Stepped vs. stepless burr adjustment and micrometer dialing.</span>
                         </li>
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Milk Texturing Fundamentals:</strong> Microfoam whirlpool physics, temperature control, and glossy pouring texture.</span>
                         </li>
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Commercial Bar Hygiene:</strong> Daily backflushing, grouphead descaling, and machine maintenance routines.</span>
                         </li>
@@ -176,7 +177,7 @@
                             <span class="font-body-md font-bold text-[14px] text-espresso-black">Batches · 6:00 AM–6:00 PM</span>
                         </div>
                         <button data-open-modal="enroll" data-course-name="Basic Course"
-                            class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 py-3 rounded hover:bg-primary-container transition-all shadow hover:-translate-y-0.5 flex items-center gap-1.5">
+                            class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 max-md:px-4 py-3 rounded whitespace-nowrap hover:bg-primary-container transition-all shadow hover:-translate-y-0.5 flex items-center gap-1.5">
                             ENROLL NOW <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
                         </button>
                     </div>
@@ -185,12 +186,12 @@
 
             <!-- Course 2: Crash Course -->
             <div class="group bg-surface-bright border border-outline-variant/50 rounded-xl overflow-hidden flex flex-col fade-in-up">
-                <div class="h-64 overflow-hidden relative">
+                <div class="h-64 max-md:h-44 overflow-hidden relative">
                     <img loading="lazy" decoding="async" alt="Crash Course practical training" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"                     src="assets/DSC01120.webp" />
                     <div class="absolute inset-0 bg-gradient-to-t from-espresso-black/50 to-transparent"></div>
                     <div class="absolute top-4 left-4 bg-crema-white px-3 py-1 font-label-caps text-[11px] font-bold text-primary border border-primary/20 rounded">INTENSIVE TRAINING</div>
                 </div>
-                <div class="p-8 flex flex-col flex-1">
+                <div class="p-8 max-md:p-5 flex flex-col flex-1">
                     <div class="flex justify-between items-start mb-3">
                         <h2 class="font-headline-md font-bold text-[26px] text-espresso-black">Crash Course</h2>
                         <span class="font-headline-md font-bold text-[18px] text-primary">10 Days</span>
@@ -198,7 +199,7 @@
                     <p class="font-body-md text-[16px] text-on-surface-variant leading-relaxed mb-6">An intensive program with a personal trainer, a Complete Coffee Book, and an optional internship based on your timetable.</p>
                     <div class="flex items-center justify-between pt-6 border-t border-outline-variant/40 mt-auto">
                         <span class="font-body-md font-bold text-[14px] text-espresso-black">Personal trainer</span>
-                        <button data-open-modal="enroll" data-course-name="Crash Course" class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 py-3 rounded hover:bg-primary-container transition-all shadow flex items-center gap-1.5">ENROLL NOW <span class="material-symbols-outlined text-[16px]">arrow_forward</span></button>
+                        <button data-open-modal="enroll" data-course-name="Crash Course" class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 max-md:px-4 py-3 rounded whitespace-nowrap hover:bg-primary-container transition-all shadow flex items-center gap-1.5">ENROLL NOW <span class="material-symbols-outlined text-[16px]">arrow_forward</span></button>
                     </div>
                 </div>
             </div>
@@ -209,7 +210,7 @@
                 <div class="absolute top-0 right-0 bg-secondary text-white font-label-caps text-[11px] font-bold px-4 py-1.5 z-10 rounded-bl">
                     SPECIALIST TRACK
                 </div>
-                <div class="h-64 overflow-hidden relative">
+                <div class="h-64 max-md:h-44 overflow-hidden relative">
                     <img loading="lazy" decoding="async" alt="Latte art pattern made in the latte art course" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                         src="assets/DSC01115.webp" />
                     <div class="absolute inset-0 bg-gradient-to-t from-espresso-black/50 to-transparent"></div>
@@ -218,7 +219,7 @@
                         <span class="font-label-code text-[12px] bg-espresso-black/70 px-2.5 py-1 rounded backdrop-blur-sm">MODULE 02</span>
                     </div>
                 </div>
-                <div class="p-8 flex flex-col flex-1">
+                <div class="p-8 max-md:p-5 flex flex-col flex-1">
                     <div class="flex justify-between items-start mb-3">
                                             <h2 class="font-headline-md font-bold text-[26px] text-espresso-black">Latte Art Course</h2>
                                             <span class="font-headline-md font-bold text-[18px] text-primary">15 Days</span>
@@ -229,19 +230,19 @@
 
                     <h4 class="font-label-caps text-[12px] font-bold text-espresso-black mb-3 tracking-wider">WHAT YOU WILL LEARN:</h4>
                     <ul class="space-y-2.5 mb-8 flex-1">
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Pour Height & Flow Dynamics:</strong> Base creation, surface tension control, and canvas preparation.</span>
                         </li>
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Classic Pattern Mastery:</strong> Multi-tier hollow hearts, 6–8 tier wing rosettas, and stacked tulips.</span>
                         </li>
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Advanced Free-Pour Figures:</strong> Elegant swans, hanging hearts, seahorses, and phoenix motifs.</span>
                         </li>
-                        <li class="flex items-start gap-2.5 font-body-md text-[15px] text-on-surface-variant">
+                        <li class="flex items-start gap-2.5 font-body-md text-[15px] max-md:text-[14px] text-on-surface-variant">
                             <span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
                             <span><strong>Competition Symmetry & Calibration:</strong> Centering, contrast definition, cup rotation, and judging rubrics.</span>
                         </li>
@@ -253,7 +254,7 @@
                                 <span class="font-body-md font-bold text-[14px] text-espresso-black">1-on-1 guidance</span>
                         </div>
                             <button data-open-modal="enroll" data-course-name="Latte Art Course"
-                            class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 py-3 rounded hover:bg-primary-container transition-all shadow hover:-translate-y-0.5 flex items-center gap-1.5">
+                            class="bg-primary text-white font-label-caps text-[13px] font-bold px-7 max-md:px-4 py-3 rounded whitespace-nowrap hover:bg-primary-container transition-all shadow hover:-translate-y-0.5 flex items-center gap-1.5">
                             ENROLL NOW <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
                         </button>
                     </div>
@@ -271,7 +272,7 @@
             <p class="font-body-md text-[17px] text-on-surface-variant">We believe in deliberate practice with commercial equipment, real specialty beans, and 1-on-1 instructor feedback.</p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 px-4 md:px-8">
+        <div class="m-swipe grid grid-cols-1 md:grid-cols-3 gap-6 px-4 md:px-8">
             <div class="bg-crema-white p-6 rounded-lg border border-outline-variant/40">
                 <span class="material-symbols-outlined text-primary text-[36px] mb-4">precision_manufacturing</span>
                 <h3 class="font-headline-md font-bold text-[20px] text-espresso-black mb-2">2:1 Machine Ratio</h3>
